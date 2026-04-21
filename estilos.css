@@ -1,0 +1,62 @@
+/* Fondo general */
+body {
+    background-color: #f5f7fa;
+}
+
+/* Título */
+h1 {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+/* Tabla */
+table thead {
+    background-color: #e3f2fd;
+}
+
+table thead th {
+    color: #2c3e50;
+    text-align: center;
+}
+
+/* Filas */
+.table tbody tr:nth-child(odd) {
+    background-color: #f8f9fa;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #eef5ff;
+}
+
+/* Hover */
+.table tbody tr:hover {
+    background-color: #e1f5fe;
+}
+
+/* Botón */
+#botonGuardar {
+    background-color: #64b5f6;
+    border: none;
+}
+
+#botonGuardar:hover {
+    background-color: #42a5f5;
+}
+
+/* Inputs */
+.form-control,
+.form-select {
+    border-radius: 8px;
+}
+
+/* Radios */
+.form-check-input:checked {
+    background-color: #64b5f6;
+    border-color: #64b5f6;
+}
